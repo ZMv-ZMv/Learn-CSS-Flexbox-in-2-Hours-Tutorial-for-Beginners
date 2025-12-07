@@ -1,0 +1,52 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+h1 {
+  text-align: center;
+  font-size: 4rem;
+}
+
+.container {
+  border: 5px solid black;
+  /* height: 1600px; */
+  width: 1600px;
+  margin: 2rem auto;
+  display: flex;
+  justify-content: center;
+}
+
+.box {
+  height: 200px;
+  width: 200px;
+  border-radius: 6px;
+  font-size: 4rem;
+  text-align: center;
+}
+
+.one {
+  background-color: blueviolet;
+}
+
+.two {
+  background-color: brown;
+}
+
+.three {
+  background-color: cadetblue;
+}
+
+.four {
+  background-color: coral;
+}
+
+.five {
+  background-color: cornflowerblue;
+}
+
+.six {
+  background-color: crimson;
+}
